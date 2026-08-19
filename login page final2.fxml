@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="658.0" prefWidth="682.0" style="-fx-background-color: #f4ebd9;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="LibaryFX.LoginFinalProjectController">
+   <children>
+      <VBox layoutX="-1.0" layoutY="1.0" prefHeight="529.0" prefWidth="682.0">
+         <children>
+            <Label prefHeight="28.0" prefWidth="127.0" text="Login Page " textFill="#fc061e">
+               <VBox.margin>
+                  <Insets left="150.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="Arial Unicode MS" size="19.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="195.0" fitWidth="682.0" pickOnBounds="true">
+               <image>
+                  <Image url="@../../../../book%20huda.jpg" />
+               </image>
+            </ImageView>
+            <VBox minHeight="-Infinity" minWidth="-Infinity" prefHeight="291.0" prefWidth="682.0">
+               <children>
+                  <Label prefHeight="36.0" prefWidth="595.0" text="Welcome to Huda Library Hub Let the Learning Begin" textFill="#280303">
+                     <padding>
+                        <Insets left="180.0" top="10.0" />
+                     </padding>
+                     <font>
+                        <Font name="Arial Bold Italic" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="userName" text="User Name:" textFill="#907a09">
+                     <padding>
+                        <Insets left="180.0" top="20.0" />
+                     </padding>
+                     <font>
+                        <Font name="Arial" size="21.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="user_txt" prefHeight="17.0" prefWidth="682.0" promptText="Enter the user Name" />
+                  <Label fx:id="passWord" prefHeight="29.0" prefWidth="287.0" text="pass Word:" textFill="#907216">
+                     <padding>
+                        <Insets left="180.0" top="20.0" />
+                     </padding>
+                     <font>
+                        <Font name="Arial" size="21.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="pass_txt" promptText="Enter your Pass Word" />
+                  <HBox prefHeight="49.0" prefWidth="682.0" spacing="30.0">
+                     <children>
+                        <Button fx:id="login_btn" mnemonicParsing="false" onAction="#loginPag" prefHeight="47.0" prefWidth="103.0" text="Login" textFill="#0fc97c">
+                           <HBox.margin>
+                              <Insets bottom="20.0" left="180.0" top="30.0" />
+                           </HBox.margin>
+                           <padding>
+                              <Insets left="10.0" top="10.0" />
+                           </padding>
+                           <font>
+                              <Font name="Arial Bold" size="21.0" />
+                           </font>
+                        </Button>
+                        <Button fx:id="logout_btn" mnemonicParsing="false" prefHeight="43.0" prefWidth="116.0" text="Logout" textFill="#f20f0f">
+                           <HBox.margin>
+                              <Insets bottom="20.0" top="33.0" />
+                           </HBox.margin>
+                           <padding>
+                              <Insets left="10.0" top="10.0" />
+                           </padding>
+                           <font>
+                              <Font name="Arial Bold" size="21.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+      <HBox layoutY="496.0" prefHeight="101.0" prefWidth="682.0" spacing="50.0">
+         <children>
+            <Label prefHeight="26.0" prefWidth="394.0" text="Do you forget apassWord?">
+               <font>
+                  <Font name="Arial Bold" size="22.0" />
+               </font>
+               <HBox.margin>
+                  <Insets top="40.0" />
+               </HBox.margin>
+            </Label>
+            <Button fx:id="forg_btn" mnemonicParsing="false" onAction="#handleForgotPassword" prefHeight="33.0" prefWidth="330.0" style="-fx-background-color: #ae8a2c;" text="create anew passWord" textFill="#140f01">
+               <font>
+                  <Font name="Arial Bold" size="18.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-150.0" top="35.0" />
+               </HBox.margin>
+            </Button>
+         </children>
+      </HBox>
+      <Label fx:id="sig_hyper" layoutX="12.0" layoutY="609.0" prefHeight="26.0" prefWidth="338.0" text="Dont have an account?">
+         <font>
+            <Font name="Arial Bold" size="22.0" />
+         </font>
+         <padding>
+            <Insets right="90.0" />
+         </padding>
+      </Label>
+      <Button fx:id="account_btn" layoutX="300.0" layoutY="610.0" mnemonicParsing="false" onAction="#handleSignUp" prefHeight="35.0" prefWidth="323.0" style="-fx-background-color: #ae8a2c;" text="Create anew account">
+         <font>
+            <Font name="Arial Bold" size="20.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
